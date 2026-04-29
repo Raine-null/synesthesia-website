@@ -1,0 +1,30 @@
+body {
+  font-family: Arial, "Segoe UI Emoji", "Apple Color Emoji", sans-serif;
+  text-align: center;
+  margin: 20px;
+  margin-left: 220px;
+}
+
+#output {
+  margin-top: 20px;
+  font-size: 32px;
+}
+
+.letter {
+  display: inline-block;
+  margin: 5px;
+  padding: 10px;
+  border: 1px solid black;
+  cursor: pointer;
+}
+
+#sidebar {
+  position: fixed;
+  left: 0;
+  top: 0;
+  width: 200px;
+  height: 100%;
+  background: #f0f0f0;
+  padding: 10px;
+  border-right: 1px solid #ccc;
+}
